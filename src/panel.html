@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><title>Gazeport</title>
+<link rel="stylesheet" href="style.css">
+<header><b>◉ &nbsp;Gazeport</b><span id="site">LOCAL CAMERA</span></header>
+<main>
+<section><video muted autoplay playsinline></video><strong id="status" role="status">Camera off</strong></section>
+<div id="path"></div>
+<article>
+<small id="count">TERMINAL CONTROLS</small>
+<h1 id="target">Connect a token page</h1>
+<div id="values"></div>
+<progress max="1" value="0"></progress>
+<div id="help">Open an Axiom or GMGN token page and select the extension.</div>
+</article>
+<p>Live controls can place orders immediately. Verify the token, amount, wallet and fees on the terminal before confirming.</p>
+<label>Review<select id="review"></select></label>
+<label>Confirm<select id="confirm"></select></label>
+<label>Send live clicks<input type="checkbox" id="live"></label><footer><button id="start">Start tracking</button><button id="stop">Stop · Esc</button></footer>
+</main>
+<script src="panel.js"></script></html>
