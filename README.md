@@ -1,41 +1,41 @@
-# Gazeport
+# Oculus
 
-**Control a trading terminal with your eyes and facial expressions.** Gazeport is a desktop Chromium extension for people who find a mouse, keyboard or touchscreen difficult to use. Look left or right to browse visible controls on an Axiom or GMGN token page. Make one expression to review a selection and another to activate it.
+**Control a trading terminal with your eyes and facial expressions.** Oculus is a desktop Chromium extension for people who find a mouse, keyboard or touchscreen difficult to use. Look left or right to browse visible controls on an Axiom or GMGN token page. Make one expression to review a selection and another to activate it.
 
-**It works in hands-on testing.** The project owner tested Gazeport and confirmed it worked on their setup. Automated Chromium tests also passed against local examples of both terminal layouts. The owner's report doesn't specify a terminal or a filled order. The automated tests don't submit real trades.
+**It works in hands-on testing.** The project owner tested Oculus and confirmed it worked on their setup. Automated Chromium tests also passed against local examples of both terminal layouts. The owner's report doesn't specify a terminal or a filled order. The automated tests don't submit real trades.
 
-> **Start in Training.** You can practice the complete gesture sequence without sending a click. In Live mode, a single click can immediately spend funds or sell tokens. Gazeport cannot undo a click or verify that an order filled.
+> **Start in Training.** You can practice the complete gesture sequence without sending a click. In Live mode, a single click can immediately spend funds or sell tokens. Oculus cannot undo a click or verify that an order filled.
 
 [Use cases](#use-cases) · [Install](#install) · [First session](#first-session) · [Gesture reference](#gesture-reference) · [Live controls](#live-controls) · [Troubleshooting](#troubleshooting) · [Testing](#testing)
 
 ## Use cases
 
-| Situation | How Gazeport can help | What to plan for |
+| Situation | How Oculus can help | What to plan for |
 | --- | --- | --- |
 | Limited hand or arm movement | Browse a list of visible actions without moving a pointer between small targets. | Set up the page and camera first, independently or with assistance. |
 | Tremor or difficulty clicking precisely | Hold a direction to move one item at a time. Review the label before activating it. | Reliable eye movements and two distinct facial expressions are required. |
 | Hand fatigue or temporary injury | Use gestures for repeated navigation and preset selection during a session. | Take breaks if holding expressions or looking sideways becomes tiring. |
 | Difficulty with a particular expression | Assign raised brows in place of a smile or an open mouth. | Test both gestures separately. A gesture you make while speaking may be a poor choice. |
-| Assisted setup | A helper can position the camera and arrange the windows, then step out of view. The person using Gazeport controls each selection. | Keep credentials and wallet approvals private. A second visible face interrupts tracking. |
+| Assisted setup | A helper can position the camera and arrange the windows, then step out of view. The person using Oculus controls each selection. | Keep credentials and wallet approvals private. A second visible face interrupts tracking. |
 | Accessibility evaluation | Rehearse navigation, review, cancellation and confirmation in Training without changing the terminal. | Training does not simulate balances, prices or fills. |
 
 ### What hands-free means here
 
 Once the session is set up, you can use your eyes and face to cycle through detected controls, select presets, cancel a review and send a click. You don't have to point your eyes at the actual button. Think of left and right as **previous** and **next** in a list.
 
-Gazeport doesn't choose tokens or decide when to trade. Opening the page, signing in, starting the camera, changing modes, scrolling, typing custom amounts and handling separate wallet prompts still require another input method or assistance. If you need eye-only input without facial expressions, this version requires two expressions to activate a control.
+Oculus doesn't choose tokens or decide when to trade. Opening the page, signing in, starting the camera, changing modes, scrolling, typing custom amounts and handling separate wallet prompts still require another input method or assistance. If you need eye-only input without facial expressions, this version requires two expressions to activate a control.
 
 ## Install
 
-You need a desktop Chromium browser that allows unpacked extensions, a webcam and a visible trading panel. No microphone, Gazeport account, API key or seed phrase is required.
+You need a desktop Chromium browser that allows unpacked extensions, a webcam and a visible trading panel. No microphone, Oculus account, API key or seed phrase is required.
 
 ### Build from GitHub
 
 Install Node.js 24 with npm. Open a terminal and run these commands.
 
 ```sh
-git clone https://github.com/gibsondevs/gazeport.git
-cd gazeport
+git clone https://github.com/gibsondevs/Oculus.git
+cd Oculus
 npm ci
 npm run build
 ```
@@ -47,12 +47,12 @@ Without Git, choose **Code → Download ZIP** on GitHub, extract the archive, op
 1. In Chrome, open `chrome://extensions`.
 2. Enable **Developer mode** and select **Load unpacked**.
 3. Choose the generated **dist** folder, or the extracted extension folder containing `manifest.json`. Keep that folder in place.
-4. Pin **Gazeport** from the browser's Extensions menu.
+4. Pin **Oculus** from the browser's Extensions menu.
 5. Reload any Axiom or GMGN tabs that were already open.
 
 ### Pick a page
 
-| Terminal | Where to open Gazeport | Example path pattern |
+| Terminal | Where to open Oculus | Example path pattern |
 | --- | --- | --- |
 | [Axiom](https://axiom.trade/) | Open an individual token's trading page. | `https://axiom.trade/meme/<id>` |
 | [GMGN](https://gmgn.ai/) | Choose the chain, then open a token detail page. | `https://gmgn.ai/<chain>/token/<address>` |
@@ -63,7 +63,7 @@ Use the English interface. Keep the desired controls on screen, close menus cove
 
 ### 1. Arrange the screen and camera
 
-Put the camera near eye level with light falling on your face. Keep only one face in view. Open Gazeport from the toolbar and place its window beside the trading panel. Keep the token tab visible in its own browser window and the **Gazeport window focused**. Switching focus stops active tracking.
+Put the camera near eye level with light falling on your face. Keep only one face in view. Open Oculus from the toolbar and place its window beside the trading panel. Keep the token tab visible in its own browser window and the **Oculus window focused**. Switching focus stops active tracking.
 
 Check the site name, page URL and selected label in the panel. Leave **Send live clicks** unchecked. Verify the header says **TRAINING**.
 
@@ -110,14 +110,14 @@ Navigation wraps around at either end. The order comes from the page structure, 
 
 ## Live controls
 
-**Before switching modes**, check the actual terminal for the chain, token address, active wallet, order type, amount, fees, slippage and quick-trade settings. The numbers in Gazeport are visible numeric fields from the page. They can include unrelated values and don't establish what a trade will cost.
+**Before switching modes**, check the actual terminal for the chain, token address, active wallet, order type, amount, fees, slippage and quick-trade settings. The numbers in Oculus are visible numeric fields from the page. They can include unrelated values and don't establish what a trade will cost.
 
 1. Select **Stop**, check **Send live clicks** and verify **LIVE** in the header.
 2. Start tracking and recalibrate. Changing the mode or expressions requires stopping first.
 3. Browse to the desired label. Verify what that exact control does on the terminal. If its meaning is unclear, stop.
 4. Use the review gesture. Check the selected label again. If anything is wrong, cancel or let the timer expire.
 5. Relax at center until ready. Hold the confirmation gesture to send **one click**.
-6. Check the terminal and order history. **Click sent** only means Gazeport invoked the control. A site can ignore the click, show a prompt, reject an order or execute it immediately. Never repeat an uncertain action before checking the outcome.
+6. Check the terminal and order history. **Click sent** only means Oculus invoked the control. A site can ignore the click, show a prompt, reject an order or execute it immediately. Never repeat an uncertain action before checking the outcome.
 
 After a successful click the panel waits about 1.6 seconds, rescans and selects the first item. Read the selection again before continuing. **Stop does not uncheck Live.** Uncheck it while stopped or close and reopen the extension to return to Training.
 
@@ -126,7 +126,7 @@ After a successful click the panel waits about 1.6 seconds, rescans and selects 
 - **Separate buy controls.** If Buy only changes the order side, activate it, verify the panel changed, then select an amount preset. Review the resulting order on the terminal before activating a separate submission button. Each activation requires its own review and confirmation.
 - **Percentage sell.** If Sell opens a separate form, check the token balance and the meaning of each percentage. A label such as 25% may select a size or submit immediately. Only continue to another button if the terminal still requires submission.
 - **Quick or instant actions.** Treat an instant button or preset as the final order action. There may be no additional wallet prompt. If the result is unclear, stop and inspect order history.
-- **Change your mind.** During review, relax and look to either side or wait for expiry. Once a click has been sent, cancellation in Gazeport cannot reverse it.
+- **Change your mind.** During review, relax and look to either side or wait for expiry. Once a click has been sent, cancellation in Oculus cannot reverse it.
 
 ## What the extension checks
 
@@ -140,7 +140,7 @@ These checks cannot reliably detect changes in wallet, token identity, price, fe
 
 | Symptom | What to try |
 | --- | --- |
-| Start is disabled or no controls appear | Reload the terminal after installation. Open a supported token page, bring the English trade panel into view and reopen Gazeport. |
+| Start is disabled or no controls appear | Reload the terminal after installation. Open a supported token page, bring the English trade panel into view and reopen Oculus. |
 | Camera access denied or device missing | Check browser and operating system camera permissions. Close other camera apps, reconnect the camera and restart the panel. |
 | Need one face with eyes open | Keep other people out of frame, reduce glare and make sure both eyes are visible. A blink can interrupt a hold. |
 | Calibration keeps restarting | Keep the head steady and move the eyes in the prompted order. Reposition the camera if the three positions are hard to distinguish. |
@@ -153,9 +153,9 @@ These checks cannot reliably detect changes in wallet, token identity, price, fe
 
 ## Privacy and permissions
 
-Video is processed in the extension window using the bundled [MediaPipe face model](https://storage.googleapis.com/mediapipe-models/face_landmarker/face_landmarker/float16/1/face_landmarker.task). Gazeport requests video only. It doesn't save camera frames or calibration profiles. Stopping releases the camera. Extension page connections are restricted to the extension itself.
+Video is processed in the extension window using the bundled [MediaPipe face model](https://storage.googleapis.com/mediapipe-models/face_landmarker/face_landmarker/float16/1/face_landmarker.task). Oculus requests video only. It doesn't save camera frames or calibration profiles. Stopping releases the camera. Extension page connections are restricted to the extension itself.
 
-The [manifest](src/manifest.json) installs a content script on `https://axiom.trade/*` and `https://gmgn.ai/*`. The panel displays the current URL, control labels and numeric inputs. Keep these details private when sharing screenshots. Gazeport doesn't request private keys or sign transactions. Your trading site and wallet continue to handle account access and execution.
+The [manifest](src/manifest.json) installs a content script on `https://axiom.trade/*` and `https://gmgn.ai/*`. The panel displays the current URL, control labels and numeric inputs. Keep these details private when sharing screenshots. Oculus doesn't request private keys or sign transactions. Your trading site and wallet continue to handle account access and execution.
 
 ## Update or remove
 

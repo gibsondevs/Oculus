@@ -38,10 +38,10 @@ onpagehide=()=>stop('Stopped')
 async function refresh(){
  data=await send('list')
  index=0;render()
- if(!data.valid||!data.names.length)throw Error('Show Buy or Sell on a token page and reopen Gazeport.')
+ if(!data.valid||!data.names.length)throw Error('Show Buy or Sell on a token page and reopen Oculus.')
 }
 $('start').disabled=true
-refresh().then(()=>$('start').disabled=false).catch(e=>$('status').textContent=data?e.message:'Open Gazeport from Axiom or GMGN. Reload the terminal after installation.')
+refresh().then(()=>$('start').disabled=false).catch(e=>$('status').textContent=data?e.message:'Open Oculus from Axiom or GMGN. Reload the terminal after installation.')
 async function act(action){
  if(action==='cancel')return cancel('Cancelled')
  if(action==='left'||action==='right'){

@@ -1,7 +1,7 @@
 {
- "manifest_version":3,"name":"Gazeport","version":"0.1.0",
+ "manifest_version":3,"name":"Oculus","version":"0.1.0",
  "description":"Navigate trading controls with gaze and facial gestures.",
- "action":{"default_title":"Open Gazeport"},
+ "action":{"default_title":"Open Oculus"},
  "background":{"service_worker":"launch.js"},
  "content_scripts":[{"matches":["https://axiom.trade/*","https://gmgn.ai/*"],"js":["bridge.js"]}],
  "content_security_policy":{"extension_pages":"script-src 'self' 'wasm-unsafe-eval'; object-src 'self'; connect-src 'self'"}
